@@ -1,0 +1,7 @@
+{
+  "name": "gemini-public-page-audit",
+  "private": true,
+  "type": "module",
+  "scripts": {"audit": "tsx crawl-public-pages.ts"},
+  "dependencies": {"playwright": "1.55.0", "tsx": "4.19.2", "typescript": "5.9.2"}
+}
